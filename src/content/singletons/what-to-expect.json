@@ -19,7 +19,7 @@
   "faqs": [
     {
       "question": "What insurances do you accept?",
-      "answer": "Highmark, Blue Cross/Blue Shield, Capital Blue Cross, Geisinger, United Health Care (UHC | UBH), Optum, Aetna, and Quest and Quest Behavioral Health EAP.\n\nOut of network providers: We'll gladly provide you with a superbill to submit to your  insurance provider. Please remember that co-pays, deductibles, and any amounts not covered by your insurance remain your responsibility.\n\nBecause of federal regulations governing Medicare and Medicaid, we are unable to accept clients with these insurances, even for self-paid services. we are not in-network with these programs."
+      "answer": "Highmark, Blue Cross/Blue Shield, Capital Blue Cross, Geisinger, United Health Care (UHC | UBH), Optum, Aetna, PA CHIP plans, and Quest and Quest Behavioral Health EAP.\n\nOut of network providers: We'll gladly provide you with a superbill to submit to your  insurance provider. Please remember that co-pays, deductibles, and any amounts not covered by your insurance remain your responsibility.\n\nBecause of federal regulations governing Medicare and Medicaid, we are unable to accept clients with these insurances, even for self-paid services. we are not in-network with these programs."
     },
     {
       "question": "What is your self-pay rate?",
