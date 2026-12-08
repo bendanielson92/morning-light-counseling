@@ -3,7 +3,7 @@ import settings from '../../content/singletons/settings.json';
 
 export const prerender = false;
 
-const REQUIRED = ['name', 'email', 'phone', 'voicemail', 'payment', 'reason'] as const;
+const REQUIRED = ['name', 'email', 'phone', 'contactMethod', 'voicemail', 'payment', 'reason'] as const;
 const MAX_LEN = 300;
 
 const clean = (v: FormDataEntryValue | null) =>
@@ -21,7 +21,7 @@ export const POST: APIRoute = async ({ request, redirect }) => {
   if (clean(form.get('company'))) return redirect('/thank-you', 303);
 
   const values = Object.fromEntries(
-    ['name', 'email', 'phone', 'voicemail', 'payment', 'reason', 'referral'].map((k) => [
+    ['name', 'email', 'phone', 'contactMethod', 'voicemail', 'payment', 'reason', 'referral'].map((k) => [
       k,
       clean(form.get(k)),
     ])
@@ -39,6 +39,7 @@ export const POST: APIRoute = async ({ request, redirect }) => {
     `Name: ${values.name}`,
     `Email: ${values.email}`,
     `Phone: ${values.phone}`,
+    `Preferred method of contact: ${values.contactMethod}`,
     `Okay to leave voicemail: ${values.voicemail}`,
     `Payment: ${values.payment}`,
     `Reason: ${values.reason}`,
